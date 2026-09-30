@@ -1,3 +1,7 @@
+## 0.35.2
+
+- Fix pan using the wrong axis when camera is using different base axis
+
 ## 0.35.1
 
 - Make keyboard movement frame rate independent, normalized so multipliers keep their 60fps feel
